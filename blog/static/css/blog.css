@@ -1,0 +1,23 @@
+#main-heading {
+	font-family: "Red Hat Display", serif;
+	font-optical-sizing: auto;
+	font-weight: 700;
+	font-size: 3em;
+}
+
+#main-subheading{
+	font-family: "Red Hat Display", serif;
+	font-optical-sizing: auto;
+	font-weight: 400;
+	font-size: 2em;
+}
+
+body {
+	font-family: "Red Hat Display", serif;
+	font-weight: 300;
+	font-optical-sizing: auto;
+}
+
+.header{
+	background-color: primary;
+}
