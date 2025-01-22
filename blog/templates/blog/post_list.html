@@ -43,12 +43,12 @@
                         {% for post in posts %}
                             <article class="mb-5" id="post-{{ forloop.counter }}">
                                 <h3><a href="{{ post.get_absolute_url }}">{{ post.title }}</a></h3>
-                                <p class="blog-post-meta">Published: {{ post.published_date }}</p>
+                                <p class="blog-post-meta">Published: {{ post.published_date }}</p><p class="blog-post-meta author">By: {{ post.author.username }}</p>
                                 <p>{{ post.text|linebreaksbr }}</p>
                             </article>
                         {% endfor %}
                     </div>
-                    <div id="bdsidebar" class="col-md-4 offset-md-2">
+                    <div id="sidebar-container" class="col-md-3 offset-md-2 py-1">
                         <aside class="sticky-top">
                             <div>
                                 <h4 class="sidebar-heading">More Posts</h4>
@@ -57,9 +57,18 @@
                                     <li class="list-group-item"><a href="#post-{{ forloop.counter }}">{{ post.title }}</a></li>
                                     {% endfor %}
                                 </ul>
-                                <h4 class="sidebar-heading">About Me</h4>
+
+                                <h4 class="sidebar-heading my-2 p-1">About Me</h4>
                                 <ul class="list-group about">
-                                    <li class="list-group-item"></li>
+                                    <li class="list-group-item"><span class="avatar"></span>I'm Liz. They call me Uncle Lizard. Do not ask why, because there is not enough room to explain it here unfortunately.</li>
+                                    <li class="list-group-item">
+                                        <i class="about-link fa-solid fa-globe"></i>
+                                        <a href="https://www.lizgerrity.com">Portfolio</a>
+                                    </li>
+                                    <li class="list-group-item">
+                                        <i class="about-link fa-brands fa-github"></i>
+                                        <a href="https://www.github.com/daliz4rd" target="_blank">Github</a>
+                                    </li>
                                 </ul>
                             </div>
                         </aside>
